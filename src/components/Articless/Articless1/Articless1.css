@@ -1,0 +1,28 @@
+.articless1-hero {
+  background: url('/company.png') center/cover no-repeat;
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.articless1-content {
+  text-align: center;
+  color: #fff;
+}
+
+.articless1-content h2 {
+  font-family: 'Georgia', serif;
+  font-size: 22px;
+  letter-spacing: 1px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.articless1-arrow {
+  display: block;
+  font-size: 28px;
+  margin-top: 8px;
+  color: #fff;
+}

@@ -1,0 +1,215 @@
+.company3 {
+  background: #181515;
+  color: #fff;
+  padding: 60px 0;
+  font-family: 'Montserrat', 'Arial', sans-serif;
+}
+
+.company3-hardware {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 50px 60px 50px;
+}
+
+.company3-title {
+  font-family: 'Playfair Display', 'Montserrat', serif;
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  letter-spacing: 2px;
+  text-align: center;
+  color: #e0b96a;
+  text-shadow: 0 2px 8px rgba(224,185,106,0.12);
+}
+
+.company3-subtitle {
+  font-family: 'Montserrat', 'Arial', sans-serif;
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  color: #e0b96a;
+  text-align: center;
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.company3-hardware__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+  justify-items: center;
+}
+
+.company3-hardware__item {
+  background: #fff;
+  color: #181515;
+  border-radius: 12px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 300px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.company3-hardware__item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 32px rgba(224, 185, 106, 0.2);
+}
+
+.company3-hardware__item img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.company3-hardware__desc {
+  font-family: 'Montserrat', 'Arial', sans-serif;
+  padding: 20px 16px;
+  font-size: 16px;
+  text-align: center;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #181515;
+}
+
+.company3-production {
+  background: #faf7f2;
+  color: #181515;
+  padding: 60px 0;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.company3-production__list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.company3-production .company3-title {
+  color: #181515;
+  margin-bottom: 40px;
+}
+
+.company3-production__item {
+  display: flex;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.company3-production__item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.company3-production__item:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.company3-production__item img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+}
+
+.company3-production__desc {
+  font-family: 'Montserrat', 'Arial', sans-serif;
+  padding: 32px;
+  font-size: 17px;
+  display: flex;
+  align-items: center;
+  line-height: 1.7;
+  color: #181515;
+}
+
+/* Адаптивные стили */
+@media (max-width: 768px) {
+  .company3-hardware {
+    padding: 0 16px 40px 16px;
+  }
+  
+  .company3-production {
+    padding: 40px 16px;
+  }
+  
+  .company3-title {
+    font-size: 1.5rem;
+  }
+  
+  .company3-subtitle {
+    font-size: 1rem;
+    margin-bottom: 30px;
+  }
+  
+  .company3-hardware__list {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+  }
+  
+  .company3-production__item {
+    flex-direction: column !important;
+  }
+  
+  .company3-production__item img {
+    width: 100%;
+    height: 200px;
+  }
+  
+  .company3-production__desc {
+    padding: 24px 20px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .company3-hardware {
+    padding: 0 12px 30px 12px;
+  }
+  
+  .company3-production {
+    padding: 30px 12px;
+  }
+  
+  .company3-title {
+    font-size: 1.3rem;
+  }
+  
+  .company3-subtitle {
+    font-size: 0.9rem;
+    margin-bottom: 24px;
+  }
+  
+  .company3-hardware__list {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .company3-hardware__item {
+    max-width: 100%;
+  }
+  
+  .company3-hardware__desc {
+    padding: 16px 12px;
+    font-size: 14px;
+  }
+  
+  .company3-production__desc {
+    padding: 20px 16px;
+    font-size: 14px;
+  }
+  
+  .company3-production__item img {
+    height: 160px;
+  }
+}

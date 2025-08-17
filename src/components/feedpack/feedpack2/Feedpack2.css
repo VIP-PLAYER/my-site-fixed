@@ -1,0 +1,101 @@
+.feedpack2 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(90deg, #231f20 60%, #2d2627 100%);
+  padding: 60px 0 40px 0;
+}
+
+.feedpack2-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, 220px);
+  gap: 40px;
+  max-width: 1200px;
+  width: 100%;
+  justify-items: center;
+  align-items: center;
+  margin-top: 32px;
+}
+
+.feedpack2-item {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 6px 24px rgba(224,185,106,0.18), 0 2px 8px rgba(0,0,0,0.10);
+  border: 2px solid #e0b96a;
+  width: 260px;
+  height: 190px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+@media (max-width: 1200px) {
+  .feedpack2-grid {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 180px);
+    gap: 28px;
+    max-width: 900px;
+  }
+  .feedpack2-item {
+    width: 220px;
+    height: 150px;
+  }
+}
+
+@media (max-width: 700px) {
+  .feedpack2-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(6, 140px);
+    gap: 16px;
+    max-width: 480px;
+  }
+  .feedpack2-item {
+    width: 140px;
+    height: 90px;
+  }
+}
+
+.feedpack2-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(224,185,106,0.18), 0 2px 8px rgba(0,0,0,0.10);
+  border: 2px solid #e0b96a;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+  padding: 8px;
+}
+
+.feedpack2-item:hover img {
+  transform: scale(1.08);
+  box-shadow: 0 12px 32px rgba(224,185,106,0.28), 0 2px 8px rgba(0,0,0,0.12);
+  border-color: #cfa94e;
+}
+
+.feedpack2-item.empty {
+  background: transparent;
+  box-shadow: none;
+  pointer-events: none;
+}
+
+.feedpack2-item:hover {
+  transform: scale(1.06);
+  box-shadow: 0 12px 32px rgba(224,185,106,0.28), 0 2px 8px rgba(0,0,0,0.12);
+  border-color: #cfa94e;
+}
+
+.feedpack2-title {
+  font-family: 'Playfair Display', 'Montserrat', serif;
+  font-size: 2.2rem;
+  color: #e0b96a;
+  text-align: center;
+  margin-bottom: 0;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 8px rgba(224,185,106,0.12);
+}

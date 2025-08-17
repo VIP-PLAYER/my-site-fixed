@@ -1,0 +1,44 @@
+.ourwork2 {
+  background: #231f1c;
+  padding: 40px 0;
+  color: #fff;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.ourwork2-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.ourwork2-item {
+  background: #2e2926;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-bottom: 16px;
+}
+
+.ourwork2-item img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  display: block;
+}
+
+.ourwork2-item__title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 12px 16px 4px 16px;
+}
+
+.ourwork2-item__desc {
+  font-size: 13px;
+  color: #eae6df;
+  margin: 0 16px;
+}

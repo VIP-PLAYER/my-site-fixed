@@ -1,0 +1,50 @@
+.allworks-section {
+  background: linear-gradient(120deg, #3a2920 60%, #b88a5a 100%);
+  padding: 60px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.allworks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+  max-width: 1400px;
+  width: 96%;
+  margin: 0 auto;
+}
+
+.allworks-card {
+  background: linear-gradient(135deg, #4b2e1e 70%, #b88a5a 100%);
+  border-radius: 22px;
+  box-shadow: 0 6px 32px 0 rgba(184,138,90,0.18), 0 1.5px 0 0 #ffd37c inset;
+  border: 2px solid #a67c52;
+  overflow: hidden;
+  transition: transform 0.18s, box-shadow 0.18s;
+  position: relative;
+}
+
+.allworks-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 48px 0 rgba(184,138,90,0.28);
+}
+
+.allworks-card img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 1px solid #a67c52;
+  background: #2c2420;
+}
+
+.allworks-card-title {
+  font-family: 'Cormorant Garamond', serif;
+  color: #ffd37c;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 18px 16px 18px 16px;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 12px #b88a5a55;
+  text-align: center;
+}

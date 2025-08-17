@@ -1,0 +1,17 @@
+/* Убираем ограничения по ширине для полноэкранного отображения */
+body,
+.home2,
+.home2-works,
+.home2-process,
+.footer-content,
+.Home-hero,
+.Home-hero__bg {
+    width: 100%;
+    margin: 0;
+}
+
+.header__container {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}

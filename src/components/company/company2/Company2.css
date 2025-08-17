@@ -1,0 +1,102 @@
+.company2-materials {
+  background: #231f1c;
+  padding: 40px 0 24px 0;
+  color: #fff;
+}
+.company2-materials__row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+  margin-bottom: 18px;
+}
+.company2-materials__text {
+  font-size: 1.1rem;
+  max-width: 220px;
+  text-align: left;
+  line-height: 1.4;
+}
+.company2-materials__text--right {
+  text-align: right;
+  max-width: 220px;
+  margin-left: 24px;
+}
+.company2-materials__circle {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: #b08b4f url('/berezafanera.png') center/cover no-repeat;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  margin: 0 8px;
+  position: relative;
+}
+.company2-materials__circle:nth-child(3) {
+  background: #b08b4f url('/mdf.png') center/cover no-repeat;
+}
+.company2-materials__circle:nth-child(2) {
+  background: #b08b4f url('/shipion.png') center/cover no-repeat;
+}
+.company2-materials__circle:nth-child(4) {
+  background: #b08b4f url('/twerdthree.png') center/cover no-repeat;
+}
+
+.company2-finishes {
+  background: #f8f5ed;
+  padding: 40px 0 32px 0;
+}
+.company2-finishes__title {
+  font-size: 1.5rem;
+  font-family: 'Georgia', serif;
+  color: #231f1c;
+  margin-bottom: 32px;
+  text-align: center;
+}
+.company2-finishes__gallery {
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.company2-finishes__item {
+  background: #231f1c;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 170px;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.company2-finishes__item img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  background: #ccc;
+}
+.company2-finishes__item div {
+  color: #fff;
+  font-size: 1rem;
+  padding: 12px 8px 8px 8px;
+  text-align: center;
+}
+@media (max-width: 900px) {
+  .company2-materials__row {
+    flex-direction: column;
+    gap: 18px;
+  }
+  .company2-materials__text, .company2-materials__text--right {
+    text-align: center;
+    max-width: 100%;
+  }
+  .company2-finishes__gallery {
+    gap: 10px;
+  }
+}

@@ -1,0 +1,67 @@
+.articless2-list {
+  background: #231f20;
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: center;
+}
+
+.articless2-card {
+  display: flex;
+  background: #f5f3ec;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 800px;
+  max-width: 95vw;
+  min-height: 180px;
+  /* box-shadow убран */
+}
+
+.articless2-img {
+  width: 220px;
+  height: 180px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.articless2-info {
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.articless2-info h3 {
+  margin: 0 0 12px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #231f20;
+}
+
+.articless2-info p {
+  margin: 0 0 18px 0;
+  font-size: 15px;
+  color: #231f20;
+  line-height: 1.5;
+}
+
+.articless2-link {
+  font-size: 14px;
+  color: #7a6c5d;
+  text-decoration: none;
+  align-self: flex-end;
+  transition: color 0.2s;
+  background: none;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+.articless2-link:hover {
+  color: #231f20;
+}

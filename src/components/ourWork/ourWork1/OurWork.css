@@ -1,0 +1,36 @@
+.ourwork-hero {
+  background: url('/OurWorkHome.png') center/cover no-repeat;
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.ourwork-hero__content {
+  text-align: center;
+  color: #fff;
+  width: 100%;
+  padding: 40px 0;
+  background: rgba(35, 31, 28, 0.45);
+}
+
+.ourwork-hero__title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.2rem;
+  font-weight: 400;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.ourwork-hero__subtitle {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 1rem;
+  margin-bottom: 18px;
+}
+
+.ourwork-hero__arrow {
+  display: block;
+  font-size: 1.3rem;
+  margin-top: 8px;
+}

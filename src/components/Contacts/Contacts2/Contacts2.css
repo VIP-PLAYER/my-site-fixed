@@ -1,0 +1,36 @@
+
+.contacts2-section {
+  background: #231b18;
+  color: #fff;
+  font-family: 'Georgia', serif;
+}
+.contacts2-info {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 5% 30px 5%;
+}
+.contacts2-left, .contacts2-right {
+  width: 45%;
+  line-height: 35px;
+  font-family: 'Georgia', serif;
+}
+.contacts2-left a, .contacts2-right a {
+  color: #fff;
+  text-decoration: none;
+  line-height: 35px;
+}
+.contacts2-left i {
+  font-size: 1.2em;
+  margin-right: 10px;
+}
+.contacts2-map {
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+  background: #eee;
+}
+.contacts2-map iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
